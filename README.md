@@ -71,15 +71,10 @@ A full-stack enterprise Investor Relations platform that integrates LLMs via cus
 
 [<img src="https://img.shields.io/badge/app website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="exabase-ir-assistant-lp" />](https://exawizards.com/exabase/ir-assistant)
 
-
 <div>
 <a href="https://exawizards.com/exabase/ir-assistant" target="_blank">
     <img width="680" alt="ir-assistant-landing-page" src="https://github.com/joe-sacco/joe-sacco/assets/102517425/954a6436-a01b-4a37-be33-ea4b7f7df5b8">
 </a>
-
-<img width="763" height="173" alt="gh-2" src="https://github.com/user-attachments/assets/f22b4e6b-de7f-4823-b789-c2dadc8c675a" />
-<img width="756" height="171" alt="gh-1" src="https://github.com/user-attachments/assets/f86bcd5c-b541-46a4-8906-dcd3494bb85b" />
-
 </div>
 <br/>
 
